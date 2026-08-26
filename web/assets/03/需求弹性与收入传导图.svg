@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">同幅度提价经不同需求弹性传导至销量与收入</title>
+  <desc id="desc">左侧缺乏弹性需求在价格上升后数量只小幅下降，总收入上升；右侧富有弹性需求在相同价格涨幅下数量大幅下降，总收入下降。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ec}.panel{fill:#fffdf8;stroke:#d8d2c5;stroke-width:1.5}.axis{stroke:#26332f;stroke-width:2}.guide{stroke:#8a938f;stroke-width:1.3;stroke-dasharray:5 5}.demand{fill:none;stroke:#d8783f;stroke-width:4;stroke-linecap:round}.label{fill:#26332f;font:16px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.small{fill:#66716c;font:13px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.head{fill:#15221e;font:600 19px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.resultUp{fill:#2b8b78;font:600 16px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.resultDown{fill:#c1543c;font:600 16px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.p0{fill:#2b8b78}.p1{fill:#d8783f}.rev0{fill:#2b8b78;fill-opacity:.14;stroke:#2b8b78;stroke-width:1.5}.rev1{fill:#d8783f;fill-opacity:.14;stroke:#d8783f;stroke-width:1.5}.note{fill:#eee8dc;stroke:#d8d2c5;stroke-width:1}
+    </style>
+  </defs>
+  <rect class="bg" width="960" height="500" rx="18"/>
+  <rect class="panel" x="24" y="24" width="438" height="382" rx="14"/>
+  <rect class="panel" x="498" y="24" width="438" height="382" rx="14"/>
+
+  <text class="head" x="48" y="61">A. 缺乏弹性：|εp| &lt; 1</text>
+  <text class="small" x="48" y="84">同样提价，需求量只小幅下降</text>
+  <line class="axis" x1="92" y1="342" x2="422" y2="342"/>
+  <line class="axis" x1="92" y1="342" x2="92" y2="112"/>
+  <text class="label" x="337" y="375">数量 Q</text>
+  <text class="label" transform="translate(56 244) rotate(-90)">价格 P</text>
+  <path class="demand" d="M258 120 C265 176 280 250 315 330"/>
+  <rect class="rev0" x="92" y="242" width="197" height="100"/>
+  <rect class="rev1" x="92" y="172" width="182" height="170"/>
+  <line class="guide" x1="92" y1="242" x2="289" y2="242"/>
+  <line class="guide" x1="92" y1="172" x2="274" y2="172"/>
+  <line class="guide" x1="289" y1="242" x2="289" y2="342"/>
+  <line class="guide" x1="274" y1="172" x2="274" y2="342"/>
+  <circle class="p0" cx="289" cy="242" r="6"/>
+  <circle class="p1" cx="274" cy="172" r="6"/>
+  <text class="small" x="69" y="247">P0</text><text class="small" x="69" y="177">P1</text>
+  <text class="small" x="280" y="362">Q1</text><text class="small" x="299" y="333">Q0</text>
+  <text class="resultUp" x="311" y="195">收入 ↑</text>
+  <text class="small" x="311" y="218">价增幅 &gt; 量减幅</text>
+
+  <text class="head" x="522" y="61">B. 富有弹性：|εp| &gt; 1</text>
+  <text class="small" x="522" y="84">同样提价，需求量大幅下降</text>
+  <line class="axis" x1="566" y1="342" x2="896" y2="342"/>
+  <line class="axis" x1="566" y1="342" x2="566" y2="112"/>
+  <text class="label" x="811" y="375">数量 Q</text>
+  <text class="label" transform="translate(530 244) rotate(-90)">价格 P</text>
+  <path class="demand" d="M603 137 C680 174 769 245 874 325"/>
+  <rect class="rev0" x="566" y="242" width="217" height="100"/>
+  <rect class="rev1" x="566" y="172" width="107" height="170"/>
+  <line class="guide" x1="566" y1="242" x2="783" y2="242"/>
+  <line class="guide" x1="566" y1="172" x2="673" y2="172"/>
+  <line class="guide" x1="783" y1="242" x2="783" y2="342"/>
+  <line class="guide" x1="673" y1="172" x2="673" y2="342"/>
+  <circle class="p0" cx="783" cy="242" r="6"/>
+  <circle class="p1" cx="673" cy="172" r="6"/>
+  <text class="small" x="543" y="247">P0</text><text class="small" x="543" y="177">P1</text>
+  <text class="small" x="665" y="362">Q1</text><text class="small" x="793" y="333">Q0</text>
+  <text class="resultDown" x="779" y="173">收入 ↓</text>
+  <text class="small" x="753" y="196">量减幅 &gt; 价增幅</text>
+
+  <rect class="note" x="132" y="427" width="696" height="48" rx="12"/>
+  <text class="label" x="168" y="457">局部收入传导：Δln R ≈ (1 + εp) × Δln P　｜　总收入方向 ≠ 利润方向</text>
+</svg>
