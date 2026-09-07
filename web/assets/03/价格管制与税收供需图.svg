@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">价格管制与税收对供需协调的影响</title>
+  <desc id="desc">三幅供需图分别展示有效价格上限导致短缺、有效价格下限导致剩余，以及单位税造成买方价格和卖方实收价格之间的税楔并减少成交量。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ec}.panel{fill:#fffdf8;stroke:#d8d2c5;stroke-width:1.5}.axis{stroke:#26332f;stroke-width:2}.head{fill:#15221e;font:600 18px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.label{fill:#26332f;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.small{fill:#66716c;font:12px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}.supply{fill:none;stroke:#2b8b78;stroke-width:4;stroke-linecap:round}.demand{fill:none;stroke:#d8783f;stroke-width:4;stroke-linecap:round}.policy{stroke:#7b61a8;stroke-width:3;stroke-dasharray:7 5}.guide{stroke:#7a827e;stroke-width:1.2;stroke-dasharray:4 4}.taxed{fill:none;stroke:#7b61a8;stroke-width:4;stroke-linecap:round}.point{fill:#15221e}.shortage{fill:#d8783f;opacity:.15}.surplus{fill:#2b8b78;opacity:.15}.wedge{stroke:#7b61a8;stroke-width:5}.arrow{fill:#7b61a8}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="500" rx="18"/>
+  <rect class="panel" x="20" y="20" width="373" height="460" rx="14"/>
+  <rect class="panel" x="414" y="20" width="373" height="460" rx="14"/>
+  <rect class="panel" x="808" y="20" width="372" height="460" rx="14"/>
+
+  <text class="head" x="42" y="56">A. 有效价格上限：短缺</text>
+  <text class="small" x="42" y="78">上限低于原均衡价 P*</text>
+  <line class="axis" x1="74" y1="406" x2="363" y2="406"/><line class="axis" x1="74" y1="406" x2="74" y2="112"/>
+  <text class="label" x="337" y="434">Q</text><text class="label" x="52" y="126">P</text>
+  <path class="supply" d="M96 376 L338 138"/><path class="demand" d="M96 140 L338 378"/>
+  <text class="label" x="338" y="132">S</text><text class="label" x="340" y="390">D</text>
+  <circle class="point" cx="217" cy="258" r="6"/><text class="small" x="225" y="250">E</text>
+  <line class="guide" x1="74" y1="258" x2="217" y2="258"/><text class="small" x="47" y="262">P*</text>
+  <line class="policy" x1="74" y1="316" x2="338" y2="316"/><text class="small" x="44" y="321">P̄</text>
+  <line class="guide" x1="157" y1="316" x2="157" y2="406"/><line class="guide" x1="278" y1="316" x2="278" y2="406"/>
+  <rect class="shortage" x="157" y="392" width="121" height="14"/><text class="small" x="180" y="382">短缺 Qd − Qs</text>
+  <text class="small" x="146" y="424">Qs</text><text class="small" x="269" y="424">Qd</text>
+
+  <text class="head" x="436" y="56">B. 有效价格下限：剩余</text>
+  <text class="small" x="436" y="78">下限高于原均衡价 P*</text>
+  <line class="axis" x1="468" y1="406" x2="757" y2="406"/><line class="axis" x1="468" y1="406" x2="468" y2="112"/>
+  <text class="label" x="731" y="434">Q</text><text class="label" x="446" y="126">P</text>
+  <path class="supply" d="M490 376 L732 138"/><path class="demand" d="M490 140 L732 378"/>
+  <text class="label" x="732" y="132">S</text><text class="label" x="734" y="390">D</text>
+  <circle class="point" cx="611" cy="258" r="6"/><text class="small" x="619" y="250">E</text>
+  <line class="guide" x1="468" y1="258" x2="611" y2="258"/><text class="small" x="441" y="262">P*</text>
+  <line class="policy" x1="468" y1="198" x2="732" y2="198"/><text class="small" x="438" y="203">P̲</text>
+  <line class="guide" x1="550" y1="198" x2="550" y2="406"/><line class="guide" x1="671" y1="198" x2="671" y2="406"/>
+  <rect class="surplus" x="550" y="392" width="121" height="14"/><text class="small" x="573" y="382">剩余 Qs − Qd</text>
+  <text class="small" x="539" y="424">Qd</text><text class="small" x="662" y="424">Qs</text>
+
+  <text class="head" x="830" y="56">C. 单位税：税楔与数量下降</text>
+  <text class="small" x="830" y="78">以卖方代缴画作供给上移 S+t</text>
+  <line class="axis" x1="862" y1="406" x2="1150" y2="406"/><line class="axis" x1="862" y1="406" x2="862" y2="112"/>
+  <text class="label" x="1125" y="434">Q</text><text class="label" x="840" y="126">P</text>
+  <path class="supply" d="M884 376 L1126 138"/><path class="taxed" d="M884 316 L1080 122"/><path class="demand" d="M884 140 L1126 378"/>
+  <text class="label" x="1127" y="132">S</text><text class="label" x="1068" y="116">S+t</text><text class="label" x="1128" y="390">D</text>
+  <circle class="point" cx="1005" cy="258" r="6"/><text class="small" x="1014" y="250">E</text>
+  <line class="guide" x1="1005" y1="258" x2="1005" y2="406"/><text class="small" x="996" y="424">Q*</text>
+  <circle class="point" cx="975" cy="229" r="6"/><line class="guide" x1="975" y1="229" x2="975" y2="406"/>
+  <line class="guide" x1="862" y1="229" x2="975" y2="229"/><text class="small" x="835" y="234">Pc</text>
+  <line class="guide" x1="862" y1="288" x2="975" y2="288"/><text class="small" x="835" y="293">Pp</text>
+  <line class="wedge" x1="975" y1="229" x2="975" y2="288"/><path class="arrow" d="M969 239 L975 229 L981 239Z"/><path class="arrow" d="M969 278 L975 288 L981 278Z"/>
+  <text class="small" x="918" y="263">税额 t</text><text class="small" x="966" y="424">Qt</text>
+  <text class="small" x="866" y="460">更缺乏弹性的一方通常承担更多税负</text>
+</svg>
