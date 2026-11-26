@@ -1,4 +1,5 @@
 import { promises as fs } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -134,6 +135,19 @@ async function build() {
   const data = { latestUpdated, maps, models, connections };
   const output = `/* 由 web/scripts/build-data.mjs 自动生成，请勿手动编辑。 */\nwindow.WORLD_MODEL_DATA = ${JSON.stringify(data, null, 2)};\n`;
   await fs.writeFile(path.join(webDir, "data.generated.js"), output, "utf8");
+
+  const indexPath = path.join(webDir, "index.html");
+  const index = await fs.readFile(indexPath, "utf8");
+  const assets = await Promise.all(["styles.css", "data.generated.js", "app.js"].map(async (file) => {
+    const content = await fs.readFile(path.join(webDir, file));
+    const version = createHash("sha256").update(content).digest("hex").slice(0, 12);
+    return [file, version];
+  }));
+  const versions = new Map(assets);
+  const versionedIndex = index.replace(/\b(href|src)="(styles\.css|data\.generated\.js|app\.js)(?:\?v=[^"]*)?"/g,
+    (_, attribute, file) => `${attribute}="${file}?v=${versions.get(file)}"`);
+  if (versionedIndex !== index) await fs.writeFile(indexPath, versionedIndex, "utf8");
+
   console.log(`Generated web data: ${models.length} models, ${maps.length} maps, ${connections.length} connections.`);
 }
 
