@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390" role="img" aria-labelledby="title desc">
+  <title id="title">反馈回路与时滞</title>
+  <desc id="desc">无时滞时偏差单调收敛，滞后一拍时偏差在目标两侧衰减振荡。</desc>
+  <defs><marker id="arrow" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L9 4.5 0 9Z" fill="#45566a"/></marker></defs>
+  <rect width="800" height="390" rx="16" fill="#f8fafc"/>
+  <g font-family="system-ui, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="400" y="30" fill="#20324a" font-size="20" text-anchor="middle" font-weight="700">库存偏离目标的程度</text>
+    <path d="M86 322.0H758" stroke="#d8e1eb"/>
+    <text x="72" y="327.0" fill="#45566a" font-size="14" text-anchor="end">-100</text>
+    <path d="M86 260.5H758" stroke="#d8e1eb"/>
+    <text x="72" y="265.5" fill="#45566a" font-size="14" text-anchor="end">-50</text>
+    <path d="M86 199.0H758" stroke="#45566a"/>
+    <text x="72" y="204.0" fill="#45566a" font-size="14" text-anchor="end">0</text>
+    <path d="M86 137.5H758" stroke="#d8e1eb"/>
+    <text x="72" y="142.5" fill="#45566a" font-size="14" text-anchor="end">50</text>
+    <path d="M86 76.0H758" stroke="#d8e1eb"/>
+    <text x="72" y="81.0" fill="#45566a" font-size="14" text-anchor="end">100</text>
+    <path d="M86 76V322H758" fill="none" stroke="#45566a"/>
+    <text x="86" y="343" fill="#45566a" font-size="14" text-anchor="middle">0</text>
+    <text x="142" y="343" fill="#45566a" font-size="14" text-anchor="middle">1</text>
+    <text x="198" y="343" fill="#45566a" font-size="14" text-anchor="middle">2</text>
+    <text x="254" y="343" fill="#45566a" font-size="14" text-anchor="middle">3</text>
+    <text x="310" y="343" fill="#45566a" font-size="14" text-anchor="middle">4</text>
+    <text x="366" y="343" fill="#45566a" font-size="14" text-anchor="middle">5</text>
+    <text x="422" y="343" fill="#45566a" font-size="14" text-anchor="middle">6</text>
+    <text x="478" y="343" fill="#45566a" font-size="14" text-anchor="middle">7</text>
+    <text x="534" y="343" fill="#45566a" font-size="14" text-anchor="middle">8</text>
+    <text x="590" y="343" fill="#45566a" font-size="14" text-anchor="middle">9</text>
+    <text x="646" y="343" fill="#45566a" font-size="14" text-anchor="middle">10</text>
+    <text x="702" y="343" fill="#45566a" font-size="14" text-anchor="middle">11</text>
+    <text x="758" y="343" fill="#45566a" font-size="14" text-anchor="middle">12</text>
+    <text x="421" y="371" fill="#45566a" font-size="15" text-anchor="middle">期数</text>
+    <polyline points="86,76.00 142,174.40 198,194.08 254,198.02 310,198.80 366,198.96 422,198.99 478,199.00 534,199.00 590,199.00 646,199.00 702,199.00 758,199.00" fill="none" stroke="#215ab1" stroke-width="3"/>
+    <path d="M255 53h33" stroke="#215ab1" stroke-width="3"/>
+    <text x="298" y="58" fill="#215ab1" font-size="15" text-anchor="start">无时滞</text>
+    <polyline points="86,76.00 142,174.40 198,272.80 254,292.48 310,233.44 366,158.66 422,131.10 478,163.38 534,217.70 590,246.19 646,231.24 702,193.48 758,167.69" fill="none" stroke="#9f432d" stroke-width="3" stroke-dasharray="8 5"/>
+    <path d="M420 53h33" stroke="#9f432d" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="463" y="58" fill="#9f432d" font-size="15" text-anchor="start">滞后一拍</text>
+  </g>
+</svg>

@@ -105,6 +105,21 @@ async function build() {
     }
   }
 
+  const modelIdsByFile = new Map(models.map((model) => [model.file, model.id]));
+  for (const model of models) {
+    model.body = model.body.replace(/(?<!!)\[([^\]]+)\]\(([^():#\s]+\.md)\)/g, (link, label, destination) => {
+      let relativeFile;
+      try {
+        relativeFile = decodeURIComponent(destination);
+      } catch {
+        return link;
+      }
+      const target = path.posix.join(path.posix.dirname(model.file), relativeFile);
+      const id = modelIdsByFile.get(target);
+      return id ? `[${label}](#/model/${id})` : link;
+    });
+  }
+
   const connectionSource = await fs.readFile(path.join(rootDir, "_system/CONNECTIONS.md"), "utf8");
   const connections = connectionSource.split(/\r?\n/).flatMap((line) => {
     if (!line.startsWith("| WM-")) return [];

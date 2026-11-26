@@ -43,6 +43,7 @@
     });
     output = output
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noreferrer">$1</a>')
+      .replace(/\[([^\]]+)\]\((#\/model\/WM-\d{2}-\d{3})\)/g, '<a href="$2">$1</a>')
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
       .replace(/\*([^*]+)\*/g, "<em>$1</em>");
     codeTokens.forEach((code, index) => { output = output.replace(`%%CODE${index}%%`, code); });
@@ -53,7 +54,7 @@
     const line = lines[index] || "";
     const next = lines[index + 1] || "";
     return !line.trim()
-      || /^#{1,3}\s/.test(line)
+      || /^#{1,4}\s/.test(line)
       || /^```/.test(line)
       || /^!\[[^\]]*\]\([^\s)]+(?:\s+"[^"]*")?\)\s*$/.test(line)
       || /^>\s?/.test(line)
@@ -94,7 +95,7 @@
         continue;
       }
 
-      const heading = line.match(/^(#{1,3})\s+(.+)$/);
+      const heading = line.match(/^(#{1,4})\s+(.+)$/);
       if (heading) {
         const level = heading[1].length;
         const text = heading[2].trim();
